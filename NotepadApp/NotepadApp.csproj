@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>YMH219.NotepadApp</RootNamespace>
+    <AssemblyName>YMH219.NotepadApp</AssemblyName>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- Designer alanları için XML yorum uyarısı (CS1591) bastırılır. -->
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <Product>YMH219 Not Defteri</Product>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+</Project>
