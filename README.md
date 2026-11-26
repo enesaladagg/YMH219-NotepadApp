@@ -345,4 +345,5 @@ dosyasının içeriğini bozun (ör. `{ bozuk`) ve uygulamayı yeniden açın.
 - [ ] Not şifreleme (DPAPI)
 
 ---
-**Ders:** YMH 219 – Nesne Tabanlı Programlama  ·  **Geliştirici:** _Ad Soyad – Öğrenci No_
+**Ders:** YMH 219 – Nesne Tabanlı Programlama  ·  **Geliştirici:** Enes ALADAĞ – Öğrenci No:250541128
+
