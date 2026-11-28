@@ -1,5 +1,7 @@
 # 📝 YMH219 Not Defteri
 
+**Öğrenci:** Enes ALADAĞ  ·  **Öğrenci No:** 250541128
+
 > **YMH 219 – Nesne Tabanlı Programlama** dersi kapsamında C# / .NET 8 Windows Forms ile geliştirilmiş,
 > katmanlı mimariye sahip, çökmeye dayanıklı bir masaüstü not uygulaması.
 
@@ -345,5 +347,5 @@ dosyasının içeriğini bozun (ör. `{ bozuk`) ve uygulamayı yeniden açın.
 - [ ] Not şifreleme (DPAPI)
 
 ---
-**Ders:** YMH 219 – Nesne Tabanlı Programlama  ·  **Geliştirici:** Enes ALADAĞ – Öğrenci No:250541128
+**Ders:** YMH 219 – Nesne Tabanlı Programlama  ·  **Öğrenci:** Enes ALADAĞ  ·  **Öğrenci No:** 250541128
 
