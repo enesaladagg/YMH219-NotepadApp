@@ -11,15 +11,16 @@
 
 ## 📌 İçindekiler
 1. [Proje Amacı](#-proje-amacı)
-2. [Özellikler](#-özellikler)
-3. [Ekran Görüntüleri](#-ekran-görüntüleri)
-4. [Mimari Yapı](#-mimari-yapı)
-5. [Kullanılan OOP İlkeleri ve Tasarım Desenleri](#-kullanılan-oop-ilkeleri-ve-tasarım-desenleri)
-6. [Veri Kalıcılığı ve Hata Yönetimi](#-veri-kalıcılığı-ve-hata-yönetimi)
-7. [Kurulum ve Çalıştırma](#-kurulum-ve-çalıştırma)
-8. [Klavye Kısayolları](#-klavye-kısayolları)
-9. [Bilinen Sınırlamalar](#-bilinen-sınırlamalar)
-10. [Geliştirme Yol Haritası](#-geliştirme-yol-haritası)
+2. [Kullanılan Teknolojiler](#-kullanılan-teknolojiler--nuget-paketleri)
+3. [Özellikler](#-özellikler)
+4. [Ekran Görüntüleri](#-ekran-görüntüleri)
+5. [Mimari Yapı](#-mimari-yapı)
+6. [Kullanılan OOP İlkeleri ve Tasarım Desenleri](#-kullanılan-oop-ilkeleri-ve-tasarım-desenleri)
+7. [Veri Kalıcılığı ve Hata Yönetimi](#-veri-kalıcılığı-ve-hata-yönetimi)
+8. [Kurulum ve Çalıştırma](#-kurulum-ve-çalıştırma)
+9. [Klavye Kısayolları](#-klavye-kısayolları)
+10. [Bilinen Sınırlamalar](#-bilinen-sınırlamalar)
+11. [Geliştirme Yol Haritası](#-geliştirme-yol-haritası)
 
 ---
 
@@ -28,6 +29,16 @@ Bu proje; kapsülleme, soyutlama, arayüz tabanlı programlama ve sorumluluklar�
 (Separation of Concerns) gibi nesne tabanlı programlama ilkelerinin **gerçek bir masaüstü uygulamasında**
 nasıl uygulandığını göstermek amacıyla geliştirilmiştir. Klasik "form içine her şeyi yaz" yaklaşımı yerine
 model, veri erişimi, iş mantığı ve sunum katmanları birbirinden ayrılmıştır.
+
+## 🛠 Kullanılan Teknolojiler / NuGet Paketleri
+| Teknoloji | Görevi |
+|---|---|
+| C#, .NET 8 (`net8.0-windows`), Windows Forms | Uygulama ve arayüz |
+| `System.Text.Json` | Notların JSON olarak serileştirilmesi |
+| `System.IO` (`File`, `StreamWriter`) | Dosyaya yazma, okuma, `.txt` dışa aktarma |
+| Windows Spell Checking API (COM) | Yazım denetimi |
+
+**Harici NuGet paketi kullanılmamıştır;** her şey .NET ve Windows ile gelen bileşenlerdir.
 
 ## ✨ Özellikler
 | Kategori | Özellik |
